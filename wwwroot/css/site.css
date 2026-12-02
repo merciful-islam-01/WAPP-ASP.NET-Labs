@@ -1,0 +1,89 @@
+
+/* Week 2 multi-page website styling */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+.site-header {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.site-header h1 {
+    margin-bottom: 8px;
+}
+
+.site-nav {
+    background-color: #333;
+    text-align: center;
+    padding: 12px;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+.page-container {
+    width: 82%;
+    margin: 30px auto;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.hero-card,
+.content-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-card {
+    border-left: 6px solid #1f4e79;
+}
+
+.content-card h2 {
+    color: #1f4e79;
+}
+
+.module-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.module-table th,
+.module-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.module-table th {
+    background-color: #eaf3fb;
+}
+
+.site-footer {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

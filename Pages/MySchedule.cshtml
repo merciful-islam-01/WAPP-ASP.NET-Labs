@@ -1,0 +1,160 @@
+﻿
+@page
+@model MyApp.Namespace.MyScheduleModel
+@{
+    ViewData["Title"] = "My Schedule";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>My Study Schedule</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #1e3a5f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #243b55;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1e3a5f;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eef2f7;
+        }
+
+        .goals {
+            background: white;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Weekly Study Schedule</h1>
+        <p>Planning my academic activities</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/Profile">Profile</a>
+        <a href="/Courses">Courses</a>
+        <a href="/Contact">Contact</a>
+        <a href="/MySchedule">My Schedule</a>
+    </nav>
+
+    <main>
+        <h2>Weekly Timetable</h2>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Activity</th>
+                <th>Location</th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>9:00 AM - 11:00 AM</td>
+                <td>Web Application Programming</td>
+                <td>University</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>2:00 PM - 4:00 PM</td>
+                <td>Programming Practice</td>
+                <td>Computer Lab</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>10:00 AM - 12:00 PM</td>
+                <td>Database Studies</td>
+                <td>Library</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>3:00 PM - 5:00 PM</td>
+                <td>Cyber Security Practice</td>
+                <td>Home</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>9:00 AM - 11:00 AM</td>
+                <td>Weekly Revision</td>
+                <td>Library</td>
+            </tr>
+        </table>
+
+        <section class="goals">
+            <h2>My Personal Study Goals</h2>
+
+            <ul>
+                <li>Complete all weekly programming exercises.</li>
+                <li>Improve my HTML, CSS and ASP.NET Core skills.</li>
+                <li>Practice coding for at least one hour every day.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My WAPP Website</p>
+    </footer>
+
+</body>
+</html>

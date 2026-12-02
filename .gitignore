@@ -1,0 +1,22 @@
+
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local environment and secrets
+appsettings.Development.json
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
