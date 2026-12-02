@@ -1,4 +1,3 @@
-
 # WAPP - Web Application Programming
 
 A multi-page web application developed as part of my Web Application Programming (WAPP) practical coursework.
@@ -48,13 +47,13 @@ wapp/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/merciful-islam-01/WAPP-ASP.NET-Labs.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd wapp
+cd WAPP-ASP.NET-Labs
 ```
 
 Run the application:
