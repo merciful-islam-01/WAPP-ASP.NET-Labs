@@ -1,0 +1,117 @@
+﻿
+@page
+@model MyApp.Namespace.StudentInfoModel
+
+@{
+    ViewData["Title"] = "Student Information";
+
+    var studentName = "Merciful Islam";
+    var studentId = "TP091601";
+    var programme = "BSc Computer Science (Cyber Security)";
+    var moduleName = "Web Applications";
+    var currentWeek = 3;
+    var attendanceStatus = "Present";
+
+    var skills = new string[]
+    {
+        "HTML",
+        "CSS",
+        "Razor Pages",
+        "Basic C#"
+    };
+}
+
+<div class="container py-5 student-page">
+
+    <!-- Page Heading -->
+    <div class="mb-4">
+        <span class="badge bg-primary mb-2">WEEK @currentWeek</span>
+        <h1 class="fw-bold">Student Information</h1>
+        <p class="text-muted">
+            Web Applications Practical — Student Profile and Progress
+        </p>
+    </div>
+
+    <!-- Personal Details -->
+    <section class="card mb-4">
+        <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-4">Personal Details</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <p class="text-muted mb-1">Full Name</p>
+                    <h5>@studentName</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="text-muted mb-1">Student ID</p>
+                    <h5>@studentId</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="text-muted mb-1">Programme</p>
+                    <h5>@programme</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="text-muted mb-1">Current Module</p>
+                    <h5>@moduleName</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attendance Status -->
+    <section class="card mb-4">
+        <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-3">Attendance Status</h2>
+
+            @if (attendanceStatus == "Present")
+            {
+                <div class="alert alert-success mb-0" role="alert">
+                    <strong>✓ Present</strong>
+                    <p class="mb-0">
+                        You are marked as present for this lab session.
+                    </p>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-warning mb-0" role="alert">
+                    <strong>⚠ Attendance Pending</strong>
+                    <p class="mb-0">
+                        You are not marked as present yet.
+                    </p>
+                </div>
+            }
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="card mb-4">
+        <div class="card-body p-4">
+            <h2 class="h4 fw-bold mb-3">Technical Skills</h2>
+
+            <p class="text-muted">
+                Skills covered during the Web Applications practical.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2">
+                @foreach (var skill in skills)
+                {
+                    <span class="badge bg-primary px-3 py-2">
+                        @skill
+                    </span>
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- Back Navigation -->
+    <div class="mt-4">
+        <a asp-page="/Index" class="btn btn-primary">
+            ← Back to Home
+        </a>
+    </div>
+
+</div>

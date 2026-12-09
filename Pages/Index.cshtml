@@ -1,10 +1,63 @@
 ﻿@page
 @model IndexModel
 
-<p>
-    <a href="/">Home</a> |
-    <a href="/Profile">Profile</a> |
-    <a href="/Courses">Courses</a> |
-    <a href="/Contact">Contact</a> |
-    <a href="/MySchedule">My Schedule</a>
-</p>
+@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="home-hero">
+    <div class="hero-content">
+        <span class="hero-tag">ASP.NET CORE • WEB APPLICATIONS</span>
+        <h1>Building My Web<br />Development Journey.</h1>
+        <p>
+            Welcome to my Web Applications practical project.
+            Explore my profile, courses, schedule and weekly
+            development progress.
+        </p>
+        <a href="/StudentInfo" class="hero-button">
+            Explore Student Profile →
+        </a>
+    </div>
+    <div class="hero-number">
+        <span>03</span>
+        <p>WEEK<br />IN PROGRESS</p>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="section-heading">
+        <span>EXPLORE</span>
+        <h2>My Learning Space</h2>
+        <p>Everything about my academic journey in one place.</p>
+    </div>
+
+    <div class="home-grid">
+        <a href="/Profile" class="home-card">
+            <span class="card-icon">01</span>
+            <h3>My Profile</h3>
+            <p>Get to know me and my academic background.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="/Courses" class="home-card">
+            <span class="card-icon">02</span>
+            <h3>My Courses</h3>
+            <p>Explore my modules and learning subjects.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="/MySchedule" class="home-card">
+            <span class="card-icon">03</span>
+            <h3>My Schedule</h3>
+            <p>View my academic timetable and activities.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="/StudentInfo" class="home-card">
+            <span class="card-icon">04</span>
+            <h3>Student Information</h3>
+            <p>View my student details and technical skills.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+    </div>
+</section>
